@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarist - Personalize Your Trip</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/questionnaire.css') }}">
+</head>
+
+<body>
+    <div class="q-container">
+        <!-- Skip Button -->
+        <button class="skip-btn" onclick="finishQuestionnaire()">Skip</button>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="step-indicator" id="step-indicator">Step 1 / 5</div>
+        </div>
+
+        <!-- Question Steps -->
+        <div id="steps-wrapper">
+
+            <!-- Step 1 -->
+            <div class="step active" id="step-1">
+                <h1>When are you<br>experiencing Egypt?</h1>
+                <div class="options-group">
+                    <button class="option-btn" onclick="selectOption(this)">Planning Ahead</button>
+                    <button class="option-btn" onclick="selectOption(this)">Already Here!</button>
+                    <button class="option-btn" onclick="selectOption(this)">Just exploring for now</button>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step" id="step-2">
+                <h1>How do you want your<br>days to feel?</h1>
+                <div class="options-group">
+                    <button class="option-btn" onclick="selectOption(this)">Slow & relaxed</button>
+                    <button class="option-btn" onclick="selectOption(this)">Balanced</button>
+                    <button class="option-btn" onclick="selectOption(this)">Full & active</button>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step" id="step-3">
+                <h1>What kind of experience<br>are you leaning toward?</h1>
+                <div class="options-group">
+                    <button class="option-btn" onclick="selectOption(this)">First-time classics</button>
+                    <button class="option-btn" onclick="selectOption(this)">A mix of familiar and unexpected</button>
+                    <button class="option-btn" onclick="selectOption(this)">Go deeper, not obvious</button>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step" id="step-4">
+                <h1>How much help do you<br>want with planning?</h1>
+                <div class="options-group">
+                    <button class="option-btn" onclick="selectOption(this)">I’ll organize things myself</button>
+                    <button class="option-btn" onclick="selectOption(this)">Light suggestions only</button>
+                    <button class="option-btn" onclick="selectOption(this)">Help me shape a flow</button>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="step" id="step-5">
+                <h1>Who are you traveling<br>with? (optional)</h1>
+                <div class="options-group">
+                    <button class="option-btn" onclick="selectOption(this)">Solo</button>
+                    <button class="option-btn" onclick="selectOption(this)">With friends</button>
+                    <button class="option-btn" onclick="selectOption(this)">With Family</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Navigation Buttons -->
+        <div class="nav-buttons">
+            <button class="nav-btn back-btn" id="back-btn" onclick="prevStep()">Back</button>
+            <button class="nav-btn continue-btn" onclick="nextStep()">Continue</button>
+        </div>
+    </div>
+
+    <script>
+        // Sync Server Auth with Client Auth (for Navbar)
+        // This runs when the page loads after a successful server-side signup
+        sessionStorage.setItem('tarist_session_active', 'true');
+        {% if current_user.is_authenticated %}
+        sessionStorage.setItem('tarist_user_name', '{{ current_user.name }}');
+        {% endif %}
+
+        let currentStep = 1;
+        const totalSteps = 5;
+
+        function updateUI() {
+            // Update Active Step
+            document.querySelectorAll('.step').forEach((step, index) => {
+                step.classList.toggle('active', index + 1 === currentStep);
+            });
+
+            // Update Progress Bar
+            const progress = (currentStep / totalSteps) * 100; // Full bar on last step? Or incremental? 
+            // Design shows partially full. Let's make it proportional.
+            // On step 1, 20%. Step 5, 100%.
+            document.getElementById('progress-fill').style.width = `${(currentStep / totalSteps) * 100}%`;
+
+            // Update Step Text
+            document.getElementById('step-indicator').innerText = `Step ${currentStep} / ${totalSteps}`;
+
+            // Handle Back Button Visibility
+            document.getElementById('back-btn').style.visibility = currentStep === 1 ? 'hidden' : 'visible';
+        }
+
+        function nextStep() {
+            if (currentStep < totalSteps) {
+                currentStep++;
+                updateUI();
+            } else {
+                finishQuestionnaire();
+            }
+        }
+
+        function prevStep() {
+            if (currentStep > 1) {
+                currentStep--;
+                updateUI();
+            }
+        }
+
+        function selectOption(btn) {
+            // Remove active class from siblings
+            const parent = btn.parentElement;
+            parent.querySelectorAll('.option-btn').forEach(b => b.classList.remove('selected'));
+            // Add to clicked
+            btn.classList.add('selected');
+        }
+
+        function finishQuestionnaire() {
+            // Save completion if needed, then redirect
+            window.location.href = "{{ url_for('dashboard') }}"; // Redirect to Dashboard after Questionnaire
+        }
+
+        // Initialize
+        updateUI();
+    </script>
+</body>
+
+</html>

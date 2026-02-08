@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ experience.title }} - Tarist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}"> <!-- Navbar -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/experiencedetails_clean.css') }}">
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar-landingpage">
+        <div class="logo-navbar">
+            <div class="logo-navbar">
+                <img src="{{ url_for('static', filename='images/tarist-logo.jpg') }}" alt="Tarist Logo"
+                    class="logo-image">
+            </div>
+        </div>
+        <div class="nav-links">
+            <!-- <a href="new 1.html" class="nav-item">Home</a> Removed -->
+            <a href="{{ url_for('how_it_works') }}" class="nav-item">How It Works</a>
+            <a href="{{ url_for('explore') }}" class="nav-item">Local Experiences</a>
+            <a href="{{ url_for('about') }}" class="nav-item">About Tarist</a>
+        </div>
+        <div class="auth-buttons">
+            <!-- Dynamic Auth via auth.js -->
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="details-container">
+
+        <!-- Hero/Header Section -->
+        <div class="details-header"
+            style="background-image: linear-gradient(to right, rgba(32, 54, 103, 0.95) 0%, rgba(32, 54, 103, 0.75) 50%, rgba(32, 54, 103, 0.2) 100%), url('{{ url_for('static', filename='images/' + experience.image) }}'); background-size: cover; background-position: center;">
+            <div class="header-text">
+                <h1>{{ experience.title }}</h1>
+                <p>{{ experience.duration }} • {{ experience.location }}</p>
+                <p style="margin-top: 10px; font-size: 16px; opacity: 0.9;">{{ experience.full_desc }}</p>
+            </div>
+            <div class="header-map">
+                <!-- Placeholder for map -->
+                <div class="map-placeholder"
+                    style="background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: white;">
+                    Map View</div>
+            </div>
+        </div>
+
+        <!-- Description / Focus Points -->
+        <div class="focus-points-section">
+            <h2>Core Focus Points</h2>
+            <div class="points-grid">
+                {% for point in experience.focus_points %}
+                <div class="point-card">
+                    <div class="point-icon">{{ point.icon }}</div>
+                    <h3>{{ point.title }}</h3>
+                    <p>{{ point.desc }}</p>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Action Bar -->
+        <div class="action-bar">
+            <div class="price-tag">
+                <span>{{ experience.price }}</span>
+            </div>
+            <button class="book-trip-btn detail-book-btn">Book This Experience</button>
+        </div>
+
+    </div>
+    <!-- Taribot AI -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_button.css') }}">
+    <script src="{{ url_for('static', filename='js/ai_chat.js') }}" defer></script>
+</body>
+
+</html>

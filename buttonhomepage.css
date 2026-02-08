@@ -1,0 +1,3141 @@
+/* Desktop */
+
+position: relative;
+width: 1280px;
+height: 1080px;
+left: 64px;
+top: 100px;
+overflow-y: scroll;
+
+background: #203667;
+
+
+/* navbar_landingpage */
+
+position: absolute;
+height: 75px;
+left: -47px;
+right: -18px;
+top: -9px;
+
+background: #142448;
+
+
+/* logo_navbar */
+
+position: absolute;
+width: 143px;
+height: 60px;
+left: 20px;
+top: 4px;
+
+background: url(WhatsApp Image 2025-12-27 at 11.38.24 PM);
+
+
+/* Sign_up_navbar */
+
+position: absolute;
+width: 112px;
+height: 43px;
+right: 29px;
+top: 7px;
+
+
+
+/* Rectangle 85 */
+
+position: absolute;
+width: 96px;
+height: 38px;
+right: 45px;
+top: 12px;
+
+background: #FDC554;
+border-radius: 4px;
+
+
+/* Sign Up */
+
+position: absolute;
+width: 107px;
+height: 17px;
+right: 29px;
+top: 7px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #142448;
+
+
+
+/* Login_navbar */
+
+position: absolute;
+width: 96px;
+height: 42px;
+left: 1010px;
+top: 8px;
+
+
+
+/* Rectangle 84 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 96px;
+height: 38px;
+left: 1010px;
+top: 12px;
+
+background: #142448;
+border: 3px solid #FDC554;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 4px;
+
+
+/* Log In */
+
+position: absolute;
+width: 72px;
+height: 17px;
+left: 1025px;
+top: 8px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Local Experiences */
+
+position: absolute;
+width: 220px;
+height: 40px;
+left: 572px;
+top: 9px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* About Tarist */
+
+position: absolute;
+width: 199px;
+height: 30px;
+left: 824px;
+top: 9px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* How It Works */
+
+position: absolute;
+width: 199px;
+height: 30px;
+left: 372px;
+top: 10px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Cairo_tower */
+
+position: absolute;
+width: 240px;
+height: 973.47px;
+left: 239px;
+bottom: -2px;
+
+
+
+/* Rectangle 73 */
+
+position: absolute;
+width: 151.93px;
+height: 623.91px;
+left: 283.04px;
+top: 435.73px;
+
+background: #F7B339;
+
+
+/* Rectangle 74 */
+
+position: absolute;
+width: 240px;
+height: 22.36px;
+left: 239px;
+top: 1059.64px;
+
+background: #FDC554;
+
+
+/* Rectangle 75 */
+
+position: absolute;
+width: 221.28px;
+height: 43.69px;
+left: 243.4px;
+top: 392.04px;
+
+background: #FDC554;
+
+
+/* Rectangle 76 */
+
+position: absolute;
+width: 132.11px;
+height: 101.61px;
+left: 291.84px;
+top: 295.5px;
+
+background: #FDC554;
+border-radius: 5px 5px 0px 0px;
+
+
+/* Rectangle 77 */
+
+position: absolute;
+width: 79.27px;
+height: 46.74px;
+left: 318.27px;
+top: 248.76px;
+
+background: #FDC554;
+border-radius: 3px 3px 0px 0px;
+
+
+/* Rectangle 78 */
+
+position: absolute;
+width: 4.4px;
+height: 140.23px;
+left: 355.7px;
+top: 108.53px;
+
+background: #FDC554;
+
+
+/* Group 10 */
+
+position: absolute;
+width: 156.33px;
+height: 632.04px;
+left: 280.83px;
+top: 433.7px;
+
+
+
+/* Line 13 */
+
+position: absolute;
+width: 41.66px;
+height: 0px;
+left: 402.41px;
+top: 435.73px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.63, 0.78, -0.82, 0.57, 0, 0);
+
+
+/* Line 14 */
+
+position: absolute;
+width: 125.98px;
+height: 0px;
+left: 356.85px;
+top: 435.73px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.57, 0.82, -0.86, 0.52, 0, 0);
+
+
+/* Line 15 */
+
+position: absolute;
+width: 205.12px;
+height: 0px;
+left: 308.27px;
+top: 436.25px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, 0.81, -0.84, 0.54, 0, 0);
+
+
+/* Line 16 */
+
+position: absolute;
+width: 246.96px;
+height: 0px;
+left: 285.24px;
+top: 468.25px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, 0.81, -0.85, 0.53, 0, 0);
+
+
+/* Line 17 */
+
+position: absolute;
+width: 243.66px;
+height: 0px;
+left: 285.24px;
+top: 539.38px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, 0.81, -0.84, 0.54, 0, 0);
+
+
+/* Line 18 */
+
+position: absolute;
+width: 242.02px;
+height: 0px;
+left: 285.24px;
+top: 606.44px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, 0.81, -0.84, 0.54, 0, 0);
+
+
+/* Line 19 */
+
+position: absolute;
+width: 247.58px;
+height: 0px;
+left: 280.83px;
+top: 673.51px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.61, 0.8, -0.84, 0.54, 0, 0);
+
+
+/* Line 20 */
+
+position: absolute;
+width: 246.6px;
+height: 0px;
+left: 283.04px;
+top: 740.58px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, 0.81, -0.85, 0.53, 0, 0);
+
+
+/* Line 21 */
+
+position: absolute;
+width: 252.77px;
+height: 0px;
+left: 285.24px;
+top: 801.54px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, 0.81, -0.85, 0.52, 0, 0);
+
+
+/* Line 22 */
+
+position: absolute;
+width: 239.5px;
+height: 0px;
+left: 283.04px;
+top: 866.58px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, 0.81, -0.86, 0.52, 0, 0);
+
+
+/* Line 23 */
+
+position: absolute;
+width: 158.7px;
+height: 0px;
+left: 285.24px;
+top: 941.77px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.62, 0.78, -0.83, 0.56, 0, 0);
+
+
+/* Line 24 */
+
+position: absolute;
+width: 82.02px;
+height: 0px;
+left: 280.83px;
+top: 1000.71px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.61, 0.79, -0.84, 0.55, 0, 0);
+
+
+/* Line 25 */
+
+position: absolute;
+width: 50.74px;
+height: 0px;
+left: 287.41px;
+top: 435.73px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.6, -0.8, 0.84, 0.55, 0, 0);
+
+
+/* Line 26 */
+
+position: absolute;
+width: 135.14px;
+height: 0px;
+left: 287.41px;
+top: 433.7px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.56, -0.83, 0.86, 0.51, 0, 0);
+
+
+/* Line 27 */
+
+position: absolute;
+width: 215.01px;
+height: 0px;
+left: 287.41px;
+top: 433.7px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.6, -0.8, 0.84, 0.55, 0, 0);
+
+
+/* Line 28 */
+
+position: absolute;
+width: 257.36px;
+height: 0px;
+left: 285.24px;
+top: 466.22px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, -0.81, 0.85, 0.53, 0, 0);
+
+
+/* Line 29 */
+
+position: absolute;
+width: 246.96px;
+height: 0px;
+left: 287.41px;
+top: 539.38px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, -0.81, 0.85, 0.53, 0, 0);
+
+
+/* Line 30 */
+
+position: absolute;
+width: 250.81px;
+height: 0px;
+left: 287.41px;
+top: 600.35px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.6, -0.8, 0.84, 0.54, 0, 0);
+
+
+/* Line 31 */
+
+position: absolute;
+width: 251.15px;
+height: 0px;
+left: 287.41px;
+top: 667.41px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, -0.81, 0.85, 0.53, 0, 0);
+
+
+/* Line 32 */
+
+position: absolute;
+width: 259.44px;
+height: 0px;
+left: 287.41px;
+top: 732.45px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.57, -0.82, 0.86, 0.51, 0, 0);
+
+
+/* Line 33 */
+
+position: absolute;
+width: 249.5px;
+height: 0px;
+left: 287.41px;
+top: 799.51px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.59, -0.81, 0.85, 0.53, 0, 0);
+
+
+/* Line 34 */
+
+position: absolute;
+width: 241.05px;
+height: 0px;
+left: 296.25px;
+top: 868.61px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.58, -0.82, 0.86, 0.51, 0, 0);
+
+
+/* Line 35 */
+
+position: absolute;
+width: 163.51px;
+height: 0px;
+left: 333.68px;
+top: 935.68px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.61, -0.8, 0.84, 0.54, 0, 0);
+
+
+/* Line 36 */
+
+position: absolute;
+width: 72.92px;
+height: 0px;
+left: 391.56px;
+top: 1004.77px;
+
+border: 3px solid #FDC554;
+transform: matrix(0.63, -0.78, 0.83, 0.56, 0, 0);
+
+
+/* Rectangle 79 */
+
+position: absolute;
+width: 221.28px;
+height: 11.18px;
+left: 243.4px;
+top: 391.02px;
+
+background: #F7B339;
+
+
+/* Rectangle 80 */
+
+position: absolute;
+width: 19.82px;
+height: 40.65px;
+left: 313.86px;
+top: 323.96px;
+
+background: #1E88A2;
+
+
+/* Rectangle 81 */
+
+position: absolute;
+width: 19.82px;
+height: 40.65px;
+left: 351.29px;
+top: 323.96px;
+
+background: #1E88A2;
+
+
+/* Rectangle 82 */
+
+position: absolute;
+width: 19.82px;
+height: 40.65px;
+left: 388.72px;
+top: 323.96px;
+
+background: #1E88A2;
+
+
+/* Mohamed Ali Mosque */
+
+position: absolute;
+width: 738px;
+height: 634px;
+right: -18px;
+bottom: 2px;
+
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 270px;
+height: 283.31px;
+left: 794px;
+top: 794.69px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 34 */
+
+position: absolute;
+width: 159px;
+height: 201.95px;
+left: 1095.5px;
+top: 681.37px;
+
+background: #F3E29A;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 159px;
+height: 201.95px;
+left: 603.5px;
+top: 681.37px;
+
+background: #F3E29A;
+
+
+/* Group 8 */
+
+position: absolute;
+width: 61.5px;
+height: 576.79px;
+left: 560px;
+top: 501.21px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 61.5px;
+height: 514.73px;
+left: 560px;
+top: 563.27px;
+
+
+
+/* Rectangle 48 */
+
+position: absolute;
+width: 46.59px;
+height: 266.67px;
+left: 567.45px;
+top: 811.33px;
+
+background: #FFEB96;
+
+
+/* Rectangle 49 */
+
+position: absolute;
+width: 61.5px;
+height: 15.5px;
+left: 560px;
+top: 795.83px;
+
+background: #FFEB96;
+
+
+/* Rectangle 50 */
+
+position: absolute;
+width: 46.59px;
+height: 15.5px;
+left: 567.45px;
+top: 780.33px;
+
+background: #FFEB96;
+
+
+/* Rectangle 51 */
+
+position: absolute;
+width: 39.14px;
+height: 24.81px;
+left: 571.18px;
+top: 755.52px;
+
+background: #FFEB96;
+
+
+/* Rectangle 52 */
+
+position: absolute;
+width: 27.95px;
+height: 192.25px;
+left: 576.77px;
+top: 563.27px;
+
+background: #FFEB96;
+
+
+/* Rectangle 53 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 571.18px;
+top: 603.58px;
+
+background: #FFEB96;
+
+
+/* Rectangle 54 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 571.18px;
+top: 650.09px;
+
+background: #FFEB96;
+
+
+/* Rectangle 55 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 571.18px;
+top: 693.5px;
+
+background: #FFEB96;
+
+
+/* Rectangle 56 */
+
+position: absolute;
+width: 27.95px;
+height: 27.91px;
+left: 576.77px;
+top: 535.37px;
+
+background: #1E88A2;
+border-radius: 8px 8px 0px 0px;
+
+
+/* Rectangle 57 */
+
+position: absolute;
+width: 1.86px;
+height: 15.5px;
+left: 589.82px;
+top: 519.86px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 14px;
+height: 28.38px;
+left: 584.24px;
+top: 501.21px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 10.47px;
+height: 23.47px;
+left: 584.24px;
+top: 501.21px;
+
+background: #1E88A2;
+transform: matrix(0.85, -0.52, 0.22, 0.98, 0, 0);
+
+
+/* Group 9 */
+
+position: absolute;
+width: 61.5px;
+height: 576.79px;
+left: 1236.5px;
+top: 501.21px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 61.5px;
+height: 514.73px;
+left: 1236.5px;
+top: 563.27px;
+
+
+
+/* Rectangle 48 */
+
+position: absolute;
+width: 46.59px;
+height: 266.67px;
+left: 1243.95px;
+top: 811.33px;
+
+background: #FFEB96;
+
+
+/* Rectangle 49 */
+
+position: absolute;
+width: 61.5px;
+height: 15.5px;
+left: 1236.5px;
+top: 795.83px;
+
+background: #FFEB96;
+
+
+/* Rectangle 50 */
+
+position: absolute;
+width: 46.59px;
+height: 15.5px;
+left: 1243.95px;
+top: 780.33px;
+
+background: #FFEB96;
+
+
+/* Rectangle 51 */
+
+position: absolute;
+width: 39.14px;
+height: 24.81px;
+left: 1247.68px;
+top: 755.52px;
+
+background: #FFEB96;
+
+
+/* Rectangle 52 */
+
+position: absolute;
+width: 27.95px;
+height: 192.25px;
+left: 1253.27px;
+top: 563.27px;
+
+background: #FFEB96;
+
+
+/* Rectangle 53 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 1247.68px;
+top: 603.58px;
+
+background: #FFEB96;
+
+
+/* Rectangle 54 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 1247.68px;
+top: 650.09px;
+
+background: #FFEB96;
+
+
+/* Rectangle 55 */
+
+position: absolute;
+width: 39.14px;
+height: 6.2px;
+left: 1247.68px;
+top: 693.5px;
+
+background: #FFEB96;
+
+
+/* Rectangle 56 */
+
+position: absolute;
+width: 27.95px;
+height: 27.91px;
+left: 1253.27px;
+top: 535.37px;
+
+background: #1E88A2;
+border-radius: 8px 8px 0px 0px;
+
+
+/* Rectangle 57 */
+
+position: absolute;
+width: 1.86px;
+height: 15.5px;
+left: 1266.32px;
+top: 519.86px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 14px;
+height: 28.38px;
+left: 1260.74px;
+top: 501.21px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 10.47px;
+height: 23.47px;
+left: 1260.74px;
+top: 501.21px;
+
+background: #1E88A2;
+transform: matrix(0.85, -0.52, 0.22, 0.98, 0, 0);
+
+
+/* Rectangle 31 */
+
+position: absolute;
+width: 174px;
+height: 194.69px;
+left: 588.5px;
+top: 883.31px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 174px;
+height: 194.69px;
+left: 1095.5px;
+top: 883.31px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 177px;
+height: 260.06px;
+left: 840.5px;
+top: 817.94px;
+
+background: #F3E29A;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 43.5px;
+height: 117.68px;
+left: 950px;
+top: 960.32px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 3 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 43.5px;
+height: 117.68px;
+left: 863px;
+top: 960.32px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 30px;
+height: 87.17px;
+left: 870.5px;
+top: 845.54px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 30px;
+height: 87.17px;
+left: 959px;
+top: 845.54px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 30px;
+height: 37.77px;
+left: 914px;
+top: 845.54px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Line 10 */
+
+position: absolute;
+width: 43.5px;
+height: 0px;
+left: 863px;
+top: 942.88px;
+
+background: #FDC554;
+border: 2.5px solid #FDC554;
+
+
+/* Line 11 */
+
+position: absolute;
+width: 43.5px;
+height: 0px;
+left: 950px;
+top: 942.88px;
+
+background: #FDC554;
+border: 2.5px solid #FDC554;
+
+
+/* Rectangle 8 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 31.5px;
+height: 286.22px;
+left: 762.5px;
+top: 791.78px;
+
+background: #F3E29A;
+border: 2.5px solid #FBF6DC;
+
+
+/* Rectangle 9 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 31.5px;
+height: 286.22px;
+left: 1064px;
+top: 791.78px;
+
+background: #F3E29A;
+border: 2.5px solid #FBF6DC;
+
+
+/* Rectangle 10 */
+
+position: absolute;
+width: 333px;
+height: 27.6px;
+left: 762.5px;
+top: 767.08px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 26 */
+
+position: absolute;
+width: 42px;
+height: 85.72px;
+left: 762.5px;
+top: 681.37px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 27 */
+
+position: absolute;
+width: 42px;
+height: 85.72px;
+left: 1053.5px;
+top: 681.37px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 28 */
+
+position: absolute;
+width: 21px;
+height: 39.23px;
+left: 773px;
+top: 727.86px;
+
+background: #F3E29A;
+
+
+/* Rectangle 29 */
+
+position: absolute;
+width: 21px;
+height: 42.13px;
+left: 1058px;
+top: 723.5px;
+
+background: #F3E29A;
+
+
+/* Line 12 */
+
+position: absolute;
+width: 333px;
+height: 0px;
+left: 762.5px;
+top: 781.61px;
+
+background: #FDC554;
+border: 3px solid #FDC554;
+
+
+/* Rectangle 11 */
+
+position: absolute;
+width: 289.5px;
+height: 24.7px;
+left: 785px;
+top: 742.39px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 20 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 960.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 21 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 987.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 22 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 1014.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 23 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 1041.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 14 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 804.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 15 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 831.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 16 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 855.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 17 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 882.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 18 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 909.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 19 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 15.98px;
+left: 936.5px;
+top: 745.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 25 */
+
+position: absolute;
+width: 249px;
+height: 61.02px;
+left: 804.5px;
+top: 681.37px;
+
+background: #FDC554;
+
+
+/* Rectangle 24 */
+
+position: absolute;
+width: 175.5px;
+height: 58.11px;
+left: 842px;
+top: 684.27px;
+
+background: #1E88A2;
+
+
+/* Rectangle 30 */
+
+position: absolute;
+width: 651px;
+height: 14.53px;
+left: 603.5px;
+top: 666.84px;
+
+background: #FBF6DC;
+
+
+/* Rectangle 35 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 617px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 36 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 671px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Group 4 */
+
+position: absolute;
+width: 235.5px;
+height: 11.62px;
+left: 612.5px;
+top: 668.29px;
+
+
+
+/* Rectangle 60 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 759.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 61 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 785px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 62 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 812px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 63 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 836px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 64 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 612.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 65 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 638px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 66 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 660.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 67 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 686px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 68 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 711.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 69 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 738.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Group 5 */
+
+position: absolute;
+width: 235.5px;
+height: 11.62px;
+left: 860px;
+top: 668.29px;
+
+
+
+/* Rectangle 60 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1007px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 61 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1032.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 62 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 1059.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 63 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1083.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 64 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 860px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 65 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 885.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 66 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 908px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 67 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 933.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 68 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 959px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 69 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 986px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Group 6 */
+
+position: absolute;
+width: 136.5px;
+height: 11.62px;
+left: 1107.5px;
+top: 668.29px;
+
+
+
+/* Rectangle 64 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1107.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 65 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 1133px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 66 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1155.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 67 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1181px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 68 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 1206.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 69 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 1233.5px;
+top: 668.29px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 37 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 725px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 38 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 617px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 39 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 671px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 40 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 725px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 41 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1110.5px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 42 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1164.5px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 43 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1218.5px;
+top: 791.78px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 44 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1110.5px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 45 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1164.5px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 46 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 22.5px;
+height: 43.59px;
+left: 1218.5px;
+top: 723.5px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 47 */
+
+position: absolute;
+width: 264px;
+height: 87.17px;
+left: 794px;
+top: 579.66px;
+
+background: #F7B339;
+
+
+/* Group 2 */
+
+position: absolute;
+width: 42px;
+height: 220.86px;
+left: 1050.5px;
+top: 446px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 42px;
+height: 197.09px;
+left: 1050.5px;
+top: 469.76px;
+
+
+
+/* Rectangle 48 */
+
+position: absolute;
+width: 31.82px;
+height: 102.11px;
+left: 1055.59px;
+top: 564.75px;
+
+background: #F3E29A;
+
+
+/* Rectangle 49 */
+
+position: absolute;
+width: 42px;
+height: 5.94px;
+left: 1050.5px;
+top: 558.81px;
+
+background: #F3E29A;
+
+
+/* Rectangle 50 */
+
+position: absolute;
+width: 31.82px;
+height: 5.94px;
+left: 1055.59px;
+top: 552.88px;
+
+background: #F3E29A;
+
+
+/* Rectangle 51 */
+
+position: absolute;
+width: 26.73px;
+height: 9.5px;
+left: 1058.14px;
+top: 543.38px;
+
+background: #F3E29A;
+
+
+/* Rectangle 52 */
+
+position: absolute;
+width: 19.09px;
+height: 73.61px;
+left: 1061.95px;
+top: 469.76px;
+
+background: #F3E29A;
+
+
+/* Rectangle 53 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 1058.14px;
+top: 485.2px;
+
+background: #F3E29A;
+
+
+/* Rectangle 54 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 1058.14px;
+top: 503.01px;
+
+background: #F3E29A;
+
+
+/* Rectangle 55 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 1058.14px;
+top: 519.63px;
+
+background: #F3E29A;
+
+
+/* Rectangle 56 */
+
+position: absolute;
+width: 19.09px;
+height: 10.69px;
+left: 1061.95px;
+top: 459.08px;
+
+background: #1E88A2;
+border-radius: 8px 8px 0px 0px;
+
+
+/* Rectangle 57 */
+
+position: absolute;
+width: 1.27px;
+height: 5.94px;
+left: 1070.86px;
+top: 453.14px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 9.56px;
+height: 10.87px;
+left: 1067.06px;
+top: 446px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 6.44px;
+height: 9.43px;
+left: 1067.06px;
+top: 446px;
+
+background: #1E88A2;
+transform: matrix(0.95, -0.32, 0.37, 0.93, 0, 0);
+
+
+/* Group 3 */
+
+position: absolute;
+width: 514px;
+height: 222.86px;
+left: 671px;
+top: 444px;
+
+
+
+/* Group 1 */
+
+position: absolute;
+width: 42px;
+height: 197.09px;
+left: 758px;
+top: 469.76px;
+
+
+
+/* Rectangle 48 */
+
+position: absolute;
+width: 31.82px;
+height: 102.11px;
+left: 763.09px;
+top: 564.75px;
+
+background: #F3E29A;
+
+
+/* Rectangle 49 */
+
+position: absolute;
+width: 42px;
+height: 5.94px;
+left: 758px;
+top: 558.81px;
+
+background: #F3E29A;
+
+
+/* Rectangle 50 */
+
+position: absolute;
+width: 31.82px;
+height: 5.94px;
+left: 763.09px;
+top: 552.88px;
+
+background: #F3E29A;
+
+
+/* Rectangle 51 */
+
+position: absolute;
+width: 26.73px;
+height: 9.5px;
+left: 765.64px;
+top: 543.38px;
+
+background: #F3E29A;
+
+
+/* Rectangle 52 */
+
+position: absolute;
+width: 19.09px;
+height: 73.61px;
+left: 769.45px;
+top: 469.76px;
+
+background: #F3E29A;
+
+
+/* Rectangle 53 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 765.64px;
+top: 485.2px;
+
+background: #F3E29A;
+
+
+/* Rectangle 54 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 765.64px;
+top: 503.01px;
+
+background: #F3E29A;
+
+
+/* Rectangle 55 */
+
+position: absolute;
+width: 26.73px;
+height: 2.37px;
+left: 765.64px;
+top: 519.63px;
+
+background: #F3E29A;
+
+
+/* Rectangle 56 */
+
+position: absolute;
+width: 19.09px;
+height: 10.69px;
+left: 769.45px;
+top: 459.08px;
+
+background: #1E88A2;
+border-radius: 8px 8px 0px 0px;
+
+
+/* Rectangle 57 */
+
+position: absolute;
+width: 1.27px;
+height: 5.94px;
+left: 778.36px;
+top: 453.14px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 9.56px;
+height: 10.87px;
+left: 774.55px;
+top: 446px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 6.44px;
+height: 9.43px;
+left: 774.55px;
+top: 446px;
+
+background: #1E88A2;
+transform: matrix(0.95, -0.32, 0.37, 0.93, 0, 0);
+
+
+/* Mask group */
+
+position: absolute;
+width: 29px;
+height: 33.3px;
+left: 912px;
+top: 444px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 19.57px;
+height: 28.87px;
+left: 912px;
+top: 444px;
+
+background: #1E88A2;
+transform: matrix(0.94, -0.33, 0.36, 0.93, 0, 0);
+
+
+/* Rectangle 58 */
+
+position: absolute;
+width: 3px;
+height: 18px;
+left: 924px;
+top: 466px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 29px;
+height: 33.3px;
+left: 671px;
+top: 564px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 19.57px;
+height: 28.87px;
+left: 671px;
+top: 564px;
+
+background: #1E88A2;
+transform: matrix(0.94, -0.33, 0.36, 0.93, 0, 0);
+
+
+/* Rectangle 59 */
+
+position: absolute;
+width: 3px;
+height: 18px;
+left: 683px;
+top: 586px;
+
+background: #1E88A2;
+
+
+/* Mask group */
+
+position: absolute;
+width: 29px;
+height: 33.3px;
+left: 1156px;
+top: 564px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 19.57px;
+height: 28.87px;
+left: 1156px;
+top: 564px;
+
+background: #1E88A2;
+transform: matrix(0.94, -0.33, 0.36, 0.93, 0, 0);
+
+
+/* Rectangle 60 */
+
+position: absolute;
+width: 3px;
+height: 18px;
+left: 1168px;
+top: 586px;
+
+background: #1E88A2;
+
+
+/* Rectangle 58 */
+
+position: absolute;
+width: 204px;
+height: 78.46px;
+left: 831.5px;
+top: 588.38px;
+
+background: #1E88A2;
+border-radius: 174px 134px 0px 0px;
+
+
+/* Rectangle 59 */
+
+position: absolute;
+width: 262.5px;
+height: 15.98px;
+left: 794px;
+top: 563.68px;
+
+background: #FBF6DC;
+
+
+/* Group 7 */
+
+position: absolute;
+width: 235.5px;
+height: 11.62px;
+left: 810.5px;
+top: 566.59px;
+
+
+
+/* Rectangle 60 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 957.5px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 61 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 983px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 62 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 1010px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 63 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 1034px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 64 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 810.5px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 65 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 836px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 66 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 858.5px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 67 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 12px;
+height: 11.62px;
+left: 884px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 68 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 909.5px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 69 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10.5px;
+height: 11.62px;
+left: 936.5px;
+top: 566.59px;
+
+background: #FDC554;
+border: 1px solid #FDC554;
+border-radius: 50px 50px 0px 0px;
+
+
+/* Rectangle 70 */
+
+position: absolute;
+width: 187.5px;
+height: 84.27px;
+left: 836px;
+top: 479.42px;
+
+background: #1E88A2;
+border-radius: 44px 45px 0px 0px;
+
+
+/* Rectangle 71 */
+
+position: absolute;
+width: 145.5px;
+height: 66.83px;
+left: 614px;
+top: 600px;
+
+background: #1E88A2;
+border-radius: 44px 45px 0px 0px;
+
+
+/* Rectangle 72 */
+
+position: absolute;
+width: 145.5px;
+height: 66.83px;
+left: 1095.5px;
+top: 600px;
+
+background: #1E88A2;
+border-radius: 44px 45px 0px 0px;
+
+
+/* pyramid_1\ */
+
+position: absolute;
+width: 758.4px;
+height: 539.96px;
+left: 142.6px;
+bottom: 0.04px;
+
+
+
+/* pyramid_base */
+
+position: absolute;
+width: 758.4px;
+height: 539.96px;
+left: 142.6px;
+top: 540px;
+
+
+
+/* Polygon 1 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 538.6px;
+height: 539.96px;
+left: 362.4px;
+top: 540px;
+
+background: #FDC554;
+border: 1px solid #DD9D2A;
+
+
+/* Polygon 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 360.39px;
+height: 537.06px;
+left: 142.6px;
+top: 542.32px;
+
+background: #F7B339;
+border: 1px solid #DD9D2A;
+
+
+/* pyramid_grooves */
+
+position: absolute;
+width: 211.88px;
+height: 385.93px;
+left: 417.84px;
+top: 677.17px;
+
+
+
+/* Line 1 */
+
+position: absolute;
+width: 39.6px;
+height: 0px;
+left: 532.69px;
+top: 677.17px;
+
+border: 3px solid #DD9D2A;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 53.51px;
+height: 0px;
+left: 518.83px;
+top: 721.34px;
+
+border: 3px solid #DD9D2A;
+transform: matrix(1, -0.04, 0.03, 1, 0, 0);
+
+
+/* Line 3 */
+
+position: absolute;
+width: 83.2px;
+height: 0px;
+left: 546.55px;
+top: 765.52px;
+
+border: 3px solid #DD9D2A;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 4 */
+
+position: absolute;
+width: 61.38px;
+height: 0px;
+left: 518.83px;
+top: 812.02px;
+
+border: 3px solid #DD9D2A;
+
+
+/* Line 5 */
+
+position: absolute;
+width: 77.26px;
+height: 0px;
+left: 471.31px;
+top: 842.24px;
+
+border: 3px solid #DD9D2A;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 6 */
+
+position: absolute;
+width: 61.38px;
+height: 0px;
+left: 471.31px;
+top: 937.56px;
+
+border: 3px solid #DD9D2A;
+
+
+/* Line 7 */
+
+position: absolute;
+width: 79.24px;
+height: 0px;
+left: 532.69px;
+top: 877.11px;
+
+border: 3px solid #DD9D2A;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 8 */
+
+position: absolute;
+width: 89.11px;
+height: 0px;
+left: 471.31px;
+top: 1025.91px;
+
+border: 3px solid #DD9D2A;
+
+
+/* Line 9 */
+
+position: absolute;
+width: 128.73px;
+height: 0px;
+left: 417.84px;
+top: 1060.78px;
+
+border: 3px solid #DD9D2A;
+transform: matrix(1, 0.02, -0.01, 1, 0, 0);
+
+
+/* shadow_2_landingpage */
+
+position: absolute;
+width: 546.08px;
+height: 158.84px;
+left: 513.92px;
+bottom: 322.3px;
+
+background: rgba(179, 118, 8, 0.38);
+transform: rotate(43.51deg);
+
+
+/* shadow_1_landingpage */
+
+position: absolute;
+width: 156px;
+height: 224px;
+left: 281px;
+top: 640px;
+
+background: rgba(179, 118, 8, 0.38);
+
+
+/* pyramid_2 */
+
+position: absolute;
+width: 534.38px;
+height: 399.89px;
+left: -97px;
+bottom: 1.33px;
+
+
+
+/* pyramid_base */
+
+position: absolute;
+width: 534.38px;
+height: 399.89px;
+left: -97px;
+top: 678.79px;
+
+
+
+/* Polygon 1 */
+
+position: absolute;
+width: 379.51px;
+height: 399.89px;
+left: 57.87px;
+top: 678.79px;
+
+background: #FDC554;
+
+
+/* Polygon 2 */
+
+position: absolute;
+width: 253.94px;
+height: 397.73px;
+left: -97px;
+top: 680.51px;
+
+background: #F7B339;
+
+
+/* pyramid_grooves */
+
+position: absolute;
+width: 149.29px;
+height: 285.83px;
+left: 96.94px;
+top: 780.37px;
+
+
+
+/* Line 1 */
+
+position: absolute;
+width: 27.9px;
+height: 0px;
+left: 177.86px;
+top: 780.37px;
+
+border: 3px solid #F7B339;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 37.71px;
+height: 0px;
+left: 168.1px;
+top: 813.09px;
+
+border: 3px solid #F7B339;
+transform: matrix(1, -0.05, 0.03, 1, 0, 0);
+
+
+/* Line 3 */
+
+position: absolute;
+width: 58.63px;
+height: 0px;
+left: 187.63px;
+top: 845.8px;
+
+border: 3px solid #F7B339;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 4 */
+
+position: absolute;
+width: 43.25px;
+height: 0px;
+left: 168.1px;
+top: 880.24px;
+
+border: 3px solid #F7B339;
+
+
+/* Line 5 */
+
+position: absolute;
+width: 54.44px;
+height: 0px;
+left: 134.61px;
+top: 902.62px;
+
+border: 3px solid #F7B339;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 6 */
+
+position: absolute;
+width: 43.25px;
+height: 0px;
+left: 134.61px;
+top: 973.21px;
+
+border: 3px solid #F7B339;
+
+
+/* Line 7 */
+
+position: absolute;
+width: 55.84px;
+height: 0px;
+left: 177.86px;
+top: 928.45px;
+
+border: 3px solid #F7B339;
+transform: matrix(1, -0.03, 0.02, 1, 0, 0);
+
+
+/* Line 8 */
+
+position: absolute;
+width: 62.79px;
+height: 0px;
+left: 134.61px;
+top: 1038.64px;
+
+border: 3px solid #F7B339;
+
+
+/* Line 9 */
+
+position: absolute;
+width: 90.71px;
+height: 0px;
+left: 96.94px;
+top: 1064.47px;
+
+border: 3px solid #F7B339;
+transform: matrix(1, 0.02, -0.01, 1, 0, 0);
+
+
+/* About Tarist */
+
+position: absolute;
+visibility: hidden;
+width: 199px;
+height: 30px;
+right: 841px;
+top: 28px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 11px;
+line-height: 21px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* modal_box */
+
+position: absolute;
+width: 753px;
+height: 792px;
+left: 314px;
+top: 158px;
+
+background: #FBF6DC;
+box-shadow: 4px 4px 20px 13px rgba(20, 36, 72, 0.44);
+border-radius: 35px;
+
+
+/* You can change this later */
+
+position: absolute;
+visibility: hidden;
+width: 353px;
+height: 47px;
+left: 41px;
+top: 418px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 300;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #000000;
+
+
+
+/* What brings you to Egypt? */
+
+position: absolute;
+width: 899px;
+height: 191px;
+right: 45px;
+top: 374px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 800;
+font-size: 55px;
+line-height: 103px;
+letter-spacing: 0.05em;
+
+color: #203667;
+
+
+
+/* live here_button */
+
+position: absolute;
+width: 328px;
+height: 130px;
+left: 714px;
+top: 745px;
+
+background: #FFF5C3;
+box-shadow: 3px 6px 30.5px 1px rgba(253, 197, 84, 0.3);
+border-radius: 8px;
+
+
+/* WELCOME ABOARD! */
+
+position: absolute;
+width: 962px;
+height: 173px;
+right: -40px;
+top: 203px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 900;
+font-size: 70px;
+line-height: 131px;
+display: flex;
+align-items: center;
+letter-spacing: 0.05em;
+
+color: #203667;
+
+
+
+/* Group 13 */
+
+position: absolute;
+width: nanpx;
+height: nanpx;
+left: 0px;
+top: 0px;
+
+
+
+/* Rectangle 89 */
+
+position: absolute;
+visibility: hidden;
+width: 178px;
+height: 97px;
+left: 23px;
+top: 748px;
+
+background: #D9D9D9;
+
+
+/* Group 11 */
+
+position: absolute;
+width: 328px;
+height: 130px;
+left: 354px;
+top: 745px;
+
+
+
+/* just visiting_button */
+
+position: absolute;
+width: 328px;
+height: 130px;
+left: 354px;
+top: 745px;
+
+background: #FFF5C3;
+box-shadow: 3px 6px 30.5px 1px rgba(253, 197, 84, 0.3);
+border-radius: 8px;
+
+
+/* Just Visiting! */
+
+position: absolute;
+width: 240px;
+height: 69px;
+left: 400px;
+top: 773px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 67px;
+letter-spacing: 0.05em;
+
+color: #203667;
+
+
+
+/* Group 12 */
+
+position: absolute;
+width: 240px;
+height: 69px;
+left: 781px;
+top: 777px;
+
+
+
+/* I Live Here! */
+
+position: absolute;
+width: 240px;
+height: 69px;
+left: 781px;
+top: 777px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 67px;
+letter-spacing: 0.05em;
+
+color: #203667;
+

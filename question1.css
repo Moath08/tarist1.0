@@ -1,0 +1,425 @@
+/* Desktop */
+
+position: relative;
+width: 1280px;
+height: 1080px;
+left: 64px;
+top: 100px;
+overflow-y: scroll;
+
+background: #203667;
+
+
+/* When are you experiencing Egypt? */
+
+position: absolute;
+width: 436px;
+height: 155px;
+left: calc(50% - 436px/2);
+top: 225px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 40px;
+line-height: 75px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Skip */
+
+position: absolute;
+width: 262px;
+height: 71px;
+right: -131px;
+top: 32px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 60px;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 474 */
+
+position: absolute;
+width: 872px;
+height: 75px;
+left: 204px;
+top: 437px;
+
+background: #1A2C54;
+border-radius: 8px;
+
+
+/* Rectangle 475 */
+
+position: absolute;
+width: 872px;
+height: 76px;
+left: 204px;
+top: 546px;
+
+background: #1A2C54;
+border-radius: 8px;
+
+
+/* Rectangle 476 */
+
+position: absolute;
+width: 872px;
+height: 75px;
+left: 204px;
+top: 656px;
+
+background: #1A2C54;
+border-radius: 8px;
+
+
+/* Step 1 of 5 */
+
+position: absolute;
+visibility: hidden;
+width: 133px;
+height: 31px;
+left: 115px;
+top: 57px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 37px;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 477 */
+
+position: absolute;
+visibility: hidden;
+width: 113px;
+height: 36px;
+left: 29px;
+top: 682px;
+
+background: #D9D9D9;
+
+
+/* Rectangle 479 */
+
+position: absolute;
+visibility: hidden;
+width: 113px;
+height: 36px;
+left: 29px;
+top: 682px;
+
+background: #D9D9D9;
+
+
+/* Planning Ahead */
+
+position: absolute;
+visibility: hidden;
+width: 197px;
+height: 25px;
+left: 101px;
+top: 334px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Planning Ahead */
+
+position: absolute;
+visibility: hidden;
+width: 197px;
+height: 25px;
+left: 102px;
+top: 450px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Already Here! */
+
+position: absolute;
+visibility: hidden;
+width: 197px;
+height: 25px;
+left: 102px;
+top: 450px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 480 */
+
+position: absolute;
+visibility: hidden;
+width: 197px;
+height: 14px;
+left: 104px;
+top: 44px;
+
+background: #D9D9D9;
+
+
+/* Rectangle 481 */
+
+position: absolute;
+visibility: hidden;
+width: 197px;
+height: 14px;
+left: 97px;
+top: 42px;
+
+background: #142448;
+border-radius: 15px;
+
+
+/* Back */
+
+position: absolute;
+visibility: hidden;
+width: 85px;
+height: 14px;
+left: 61px;
+top: 681px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 37px;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Back */
+
+position: absolute;
+visibility: hidden;
+width: 85px;
+height: 14px;
+left: 61px;
+top: 681px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 37px;
+letter-spacing: 0.05em;
+
+color: #FFFFFF;
+
+
+
+/* Rectangle 483 */
+
+position: absolute;
+width: 416px;
+height: 32px;
+left: 444px;
+top: 58px;
+
+background: #142448;
+border-radius: 15px;
+
+
+/* Rectangle 482 */
+
+position: absolute;
+width: 49px;
+height: 32px;
+left: 444px;
+top: 58px;
+
+background: #FDC554;
+border-radius: 15px;
+
+
+/* Step 1 / 5 */
+
+position: absolute;
+width: 133px;
+height: 31px;
+left: 585px;
+top: 142px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 24px;
+line-height: 45px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Planning Ahead */
+
+position: absolute;
+width: 427px;
+height: 25px;
+left: 222px;
+top: 437px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 67px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Already Here! */
+
+position: absolute;
+width: 427px;
+height: 25px;
+left: 211px;
+top: 555px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 67px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Just exploring for now */
+
+position: absolute;
+width: 483px;
+height: 25px;
+left: calc(50% - 483px/2 - 154.5px);
+top: 661px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 67px;
+text-align: center;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Rectangle 484 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 203px;
+height: 51px;
+left: 353px;
+top: 876px;
+
+background: #203667;
+border: 3px solid #FDC554;
+border-radius: 4px;
+
+
+/* Rectangle 485 */
+
+position: absolute;
+width: 203px;
+height: 51px;
+left: 720px;
+top: 876px;
+
+background: #FDC554;
+border-radius: 4px;
+
+
+/* Back */
+
+position: absolute;
+width: 153px;
+height: 20px;
+left: 409px;
+top: 870px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 60px;
+letter-spacing: 0.05em;
+
+color: #F2F4EF;
+
+
+
+/* Continue */
+
+position: absolute;
+width: 152px;
+height: 20px;
+right: 376px;
+top: 869px;
+
+font-family: 'Cairo';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 60px;
+letter-spacing: 0.05em;
+
+color: #203667;
+

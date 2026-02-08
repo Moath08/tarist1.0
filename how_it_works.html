@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Tarist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/how_it_works_style.css') }}">
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar-landingpage">
+        <div class="logo-navbar">
+            <div class="logo-navbar">
+                <img src="{{ url_for('static', filename='images/tarist-logo.jpg') }}" alt="Tarist Logo"
+                    class="logo-image">
+            </div>
+        </div>
+        <div class="nav-links">
+            <!-- <a href="new 1.html" class="nav-item">Home</a> Removed -->
+            <a href="{{ url_for('how_it_works') }}" class="nav-item active">How It Works</a>
+            <a href="{{ url_for('explore') }}" class="nav-item">Local Experiences</a>
+            <a href="{{ url_for('about') }}" class="nav-item">About Tarist</a>
+        </div>
+        <div class="auth-buttons">
+            <a href="{{ url_for('login') }}" class="login-btn">Log In</a>
+            <a href="{{ url_for('signup') }}" class="signup-btn">Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="how-it-works-container">
+        <!-- Hero -->
+        <header class="how-hero">
+            <h1>How Tarist Works</h1>
+            <h2>Plan less. Experience more.</h2>
+            <p class="hero-subtext">Tarist guides you through Egypt in three simple stages — before you arrive and while
+                you’re on the ground.</p>
+        </header>
+
+        <!-- Steps Timeline -->
+        <div class="steps-timeline">
+            <!-- Step 1 -->
+            <div class="step-card">
+                <div class="step-number">1️⃣</div>
+                <div class="step-content">
+                    <h3>Tell Us About Your Trip</h3>
+                    <p>You start by answering a few quick questions:</p>
+                    <ul>
+                        <li>When are you traveling?</li>
+                        <li>Who are you traveling with?</li>
+                        <li>Your interests, pace, and budget</li>
+                        <li>Tourist or local trip?</li>
+                    </ul>
+                    <p class="step-note">This helps Tarist understand how you travel, not just where you’re going.</p>
+                    <p class="highlight-text">No generic itineraries. No copy-paste plans.</p>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step-card">
+                <div class="step-number">2️⃣</div>
+                <div class="step-content">
+                    <h3>Get Your Personalized Egypt Plan</h3>
+                    <p>Based on your preferences, Taribot builds a personalized itinerary made specifically for Egypt.
+                    </p>
+                    <div class="feature-list">
+                        <p>You’ll get:</p>
+                        <ul>
+                            <li>A day-by-day plan</li>
+                            <li>Attractions, food spots, and transport suggestions</li>
+                            <li>Realistic timing based on Egyptian logistics</li>
+                            <li>Local tips you won’t find on global platforms</li>
+                        </ul>
+                    </div>
+                    <p class="highlight-text">You can edit, regenerate, or save everything — you’re always in control.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step-card">
+                <div class="step-number">3️⃣</div>
+                <div class="step-content">
+                    <h3>Book What You Need (Optional)</h3>
+                    <p>Once your plan makes sense, you can book directly through Tarist:</p>
+                    <ul>
+                        <li>Local tour guides</li>
+                        <li>Activities and experiences</li>
+                        <li>(Later) hotels, transport, and more</li>
+                    </ul>
+                    <p class="step-note">No pressure. No forced bookings.</p>
+                    <p class="highlight-text">Tarist works even if you just want the plan.</p>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step-card">
+                <div class="step-number">4️⃣</div>
+                <div class="step-content">
+                    <h3>Explore Egypt With Confidence</h3>
+                    <p>While you’re traveling, Tarist stays with you.</p>
+                    <p>Use the app to:</p>
+                    <ul>
+                        <li>Check your daily plan</li>
+                        <li>Navigate places</li>
+                        <li>Get quick answers from Taribot</li>
+                        <li>Access saved info offline</li>
+                    </ul>
+                    <p class="highlight-text">If plans change — Tarist adapts with you.</p>
+                </div>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="step-card">
+                <div class="step-number">5️⃣</div>
+                <div class="step-content">
+                    <h3>Discover Like a Local</h3>
+                    <p>Go beyond the tourist route with:</p>
+                    <ul>
+                        <li>Local Favorites curated by Egyptians</li>
+                        <li>Hidden gems near you</li>
+                        <li>Weekend Egypt Mode for spontaneous trips</li>
+                    </ul>
+                    <p class="highlight-text">This is where the real Egypt starts.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Built for Real Conditions -->
+        <section class="conditions-section">
+            <h2 class="section-title">Built for Real Conditions</h2>
+            <p class="section-subtitle">Egypt isn’t always predictable — and Tarist is built for that.</p>
+
+            <div class="conditions-grid">
+                <div class="condition-item">✔ Offline maps & itineraries</div>
+                <div class="condition-item">✔ Emergency info</div>
+                <div class="condition-item">✔ Egypt-aware recommendations</div>
+                <div class="condition-item">✔ Verified local guides</div>
+            </div>
+
+            <p class="closing-text">So you travel smarter, not harder.</p>
+        </section>
+
+        <!-- Final Summary -->
+        <section class="final-summary">
+            <h2>That’s It. No Complications.</h2>
+            <div class="summary-points">
+                <p>No jumping between apps.</p>
+                <p>No confusing research.</p>
+                <p>No tourist traps.</p>
+            </div>
+            <p class="final-cta">Just Egypt — planned right.</p>
+            <a href="{{ url_for('signup') }}" class="action-btn">Start Planning Now</a>
+        </section>
+
+    </div>
+    <!-- Taribot AI -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_button.css') }}">
+    <script src="{{ url_for('static', filename='js/ai_chat.js') }}" defer></script>
+</body>
+
+</html>

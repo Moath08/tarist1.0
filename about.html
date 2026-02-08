@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Tarist - Experience Egypt</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/about_style.css') }}">
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar-landingpage">
+        <div class="logo-navbar">
+            <div class="logo-navbar">
+                <img src="{{ url_for('static', filename='images/tarist-logo.jpg') }}" alt="Tarist Logo"
+                    class="logo-image">
+            </div>
+        </div>
+        <div class="nav-links">
+            <!-- <a href="new 1.html" class="nav-item">Home</a> Removed -->
+            <a href="{{ url_for('how_it_works') }}" class="nav-item">How It Works</a>
+            <a href="{{ url_for('explore') }}" class="nav-item">Local Experiences</a>
+            <a href="{{ url_for('about') }}" class="nav-item active">About Tarist</a>
+        </div>
+        <div class="auth-buttons">
+            <a href="{{ url_for('login') }}" class="login-btn">Log In</a>
+            <a href="{{ url_for('signup') }}" class="signup-btn">Sign Up</a>
+        </div>
+    </nav>
+
+    <div class="about-container">
+        <!-- Hero -->
+        <header class="about-hero">
+            <h1>About Tarist</h1>
+            <h2>🇪🇬 Made in Egypt. Built for real travel.</h2>
+        </header>
+
+        <!-- Intro -->
+        <div class="text-block">
+            <p>Tarist is an Egypt-focused travel platform that helps you plan, personalize, and actually enjoy your trip
+                — before and during the journey.</p>
+            <p>We’re built by Egyptians who know the country beyond the tourist brochures, and designed for travelers
+                who want more than just bookings and reviews. Whether you’re visiting Egypt for the first time or
+                rediscovering it as a local, Tarist turns planning chaos into a smooth, guided experience.</p>
+        </div>
+
+        <!-- What Makes Tarist Different -->
+        <h2 class="section-title">What Makes Tarist Different?</h2>
+
+        <div class="highlight-box">
+            <h3>We Do The Whole Journey</h3>
+            <p>Most platforms just sell tickets or suggest places. Tarist brings planning, booking, guidance, and
+                exploration into one Egypt-only ecosystem.</p>
+        </div>
+
+        <div class="features-grid">
+            <!-- Card 1 -->
+            <div class="feature-card">
+                <span class="card-icon">🧭</span>
+                <h3>One place for everything</h3>
+                <p>Hotels, transport, food, attractions, itineraries — all connected, all Egypt-specific.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="feature-card">
+                <span class="card-icon">🤖</span>
+                <h3>Meet Taribot</h3>
+                <p>Not generic AI. Egypt-aware AI.</p>
+                <ul>
+                    <li>Build personalized itineraries</li>
+                    <li>Avoid tourist traps</li>
+                    <li>Get day-to-day guidance</li>
+                </ul>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="feature-card">
+                <span class="card-icon">🧑‍🏫</span>
+                <h3>Local tour guides</h3>
+                <p>Book verified Egyptian guides through a flexible marketplace. Solo, group, or kid-friendly
+                    experiences.</p>
+                <p>You choose the vibe. We handle the trust.</p>
+            </div>
+        </div>
+
+        <!-- For Travelers & Egyptians -->
+        <h2 class="section-title">Built for Everyone</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="card-icon">🌍</span>
+                <h3>For International Travelers</h3>
+                <ul>
+                    <li>Language & currency help</li>
+                    <li>Cultural context</li>
+                    <li>Safer, clearer planning</li>
+                    <li>Offline access when internet fails</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <span class="card-icon">🇪🇬</span>
+                <h3>For Egyptians</h3>
+                <ul>
+                    <li>Weekend Egypt Mode for quick getaways</li>
+                    <li>Local favorites & hidden gems</li>
+                    <li>A new way to explore your own country</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Offline Mode -->
+        <div class="highlight-box" style="border-color: #1E9AAD;">
+            <h3 style="color: #1E9AAD;">Travel That Works Offline</h3>
+            <p>Egypt isn’t always online — and that’s okay. Tarist includes offline mode with downloadable maps, saved
+                itineraries, and emergency info. So you’re never stuck when the signal drops.</p>
+        </div>
+
+        <!-- Vision -->
+        <div class="vision-section">
+            <h2>Our Vision</h2>
+            <blockquote>"To become the most trusted, accurate, and enjoyable way to experience Egypt — for anyone,
+                anywhere."</blockquote>
+            <p>No surface-level recommendations. No overpriced, mass-market tours. No guessing. Just real Egypt, planned
+                right.</p>
+
+            <div style="margin-top: 40px;">
+                <h3>Why We Exist</h3>
+                <p>Because no one understands Egypt better than the people who live it.</p>
+            </div>
+        </div>
+
+    </div>
+    <!-- Taribot AI -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_button.css') }}">
+    <script src="{{ url_for('static', filename='js/ai_chat.js') }}" defer></script>
+</body>
+
+</html>

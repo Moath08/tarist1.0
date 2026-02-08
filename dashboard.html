@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Tarist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/explore_style.css') }}">
+    <style>
+        .dashboard-container {
+            padding: 100px 64px 40px 64px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .dashboard-section {
+            margin-bottom: 60px;
+        }
+
+        .section-header {
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(253, 197, 84, 0.2);
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-header h2 {
+            font-size: 32px;
+            color: #FDC554;
+            margin: 0;
+        }
+
+        .chat-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .chat-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .chat-icon {
+            font-size: 30px;
+        }
+
+        .chat-details h3 {
+            margin: 0 0 5px 0;
+            font-size: 18px;
+            color: #F2F4EF;
+        }
+
+        .chat-details p {
+            margin: 0;
+            color: #B0B0B0;
+            font-size: 14px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 20px;
+            color: #ccc;
+        }
+    </style>
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar-landingpage">
+        <div class="logo-navbar">
+            <div class="logo-navbar">
+                <img src="{{ url_for('static', filename='images/tarist-logo.jpg') }}" alt="Tarist Logo"
+                    class="logo-image">
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="{{ url_for('how_it_works') }}" class="nav-item">How It Works</a>
+            <a href="{{ url_for('explore') }}" class="nav-item">Local Experiences</a>
+            <a href="{{ url_for('about') }}" class="nav-item">About Tarist</a>
+        </div>
+        <div class="auth-buttons">
+            <!-- Dynamic Auth via auth.js -->
+        </div>
+    </div>
+
+    <div class="dashboard-container">
+        <h1>My Dashboard</h1>
+
+        <!-- Section 1: My Trips (Questionnaire Results) -->
+        <div class="dashboard-section">
+            <div class="section-header">
+                <h2>🗺️ My Planned Trips</h2>
+            </div>
+            {% if trips %}
+            <div class="experiences-grid" style="flex-wrap: wrap;">
+                <!-- Placeholder logic for trips -->
+                <div class="experience-card">
+                    <div class="card-image" style="background: linear-gradient(45deg, #203667, #FDC554);"></div>
+                    <div class="card-content">
+                        <div class="card-price">Pending</div>
+                        <h3>Cairo Cultural Dive</h3>
+                        <div class="card-meta">
+                            <span>Based on your preferences</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <div class="empty-state">
+                <p>No trips planned yet. Finish the onboarding to get a plan!</p>
+            </div>
+            {% endif %}
+        </div>
+
+        <!-- Section 2: Booked Experiences -->
+        <div class="dashboard-section">
+            <div class="section-header">
+                <h2>🎟️ Booked Experiences</h2>
+            </div>
+            <div class="experiences-grid" id="booked-grid" style="flex-wrap: wrap;">
+                <!-- JS will populate this -->
+                <div class="empty-state" id="no-bookings-msg">
+                    <p>You haven't booked any experiences yet.</p>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const bookedGrid = document.getElementById('booked-grid');
+                const noBookingsMsg = document.getElementById('no-bookings-msg');
+                const bookings = JSON.parse(sessionStorage.getItem('tarist_bookings') || '[]');
+
+                if (bookings.length > 0) {
+                    noBookingsMsg.style.display = 'none';
+                    bookings.forEach(exp => {
+                        const cardHTML = `
+                            <div class="experience-card" style="height: auto; min-height: 250px;">
+                                <div class="card-content" style="height: auto;">
+                                    <div class="card-price" style="background: #203667; color: #FDC554;">Confirmed</div>
+                                    <h3>${exp.title}</h3>
+                                    <p style="font-size: 14px; margin-top: 5px;">${exp.desc}</p>
+                                    <div class="card-meta">
+                                        <span>Booked via Taribot</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `;
+                        bookedGrid.insertAdjacentHTML('beforeend', cardHTML);
+                    });
+                }
+            });
+        </script>
+
+        <!-- Section 3: Discussions with Taribot -->
+        <div class="dashboard-section">
+            <div class="section-header">
+                <h2>🤖 Discussions with Taribot</h2>
+            </div>
+            <div class="chat-list">
+                <div class="chat-item">
+                    <div class="chat-icon">🤖</div>
+                    <div class="chat-details">
+                        <h3>Taribot Assistant</h3>
+                        <p>Last Activity: Today at 10:30 AM</p>
+                        <p style="margin-top: 5px; color: #FDC554; font-size: 12px;">"I can help you find the best
+                            koshary in Downtown..."</p>
+                    </div>
+                    <button
+                        style="margin-left: auto; padding: 8px 20px; background: #203667; border: 1px solid #FDC554; color: #FDC554; border-radius: 20px; cursor: pointer;">Continue
+                        Chat</button>
+                </div>
+                <div class="chat-item">
+                    <div class="chat-icon">📍</div>
+                    <div class="chat-details">
+                        <h3>Trip Planning #1</h3>
+                        <p>Created on Jan 30, 2026</p>
+                    </div>
+                    <button
+                        style="margin-left: auto; padding: 8px 20px; background: #203667; border: 1px solid #666; color: #ccc; border-radius: 20px; cursor: pointer;">View
+                        Archive</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- AI Chat -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_button.css') }}">
+    <script src="{{ url_for('static', filename='js/ai_chat.js') }}" defer></script>
+</body>
+
+</html>

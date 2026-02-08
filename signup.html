@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarist - Sign Up</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}"> <!-- Reuse Navbar styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login_style.css') }}">
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar Removed -->
+
+    <!-- Signup Split Container -->
+    <div class="split-container signup-layout">
+        <!-- Left Side: Image -->
+        <div class="image-side">
+            <div class="image-overlay"></div>
+        </div>
+
+        <!-- Right Side: Form -->
+        <div class="form-side">
+            <div class="form-content">
+                {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                <div class="alert alert-warning"
+                    style="background: rgba(253, 197, 84, 0.1); border: 1px solid #FDC554; padding: 12px; border-radius: 8px; margin-bottom: 20px; color: #FDC554; text-align: center; font-size: 14px;">
+                    {{ messages[-1] }}
+                </div>
+                {% endif %}
+                {% endwith %}
+                <h1 class="auth-title">Sign Up</h1>
+                <p class="auth-subtitle">Your journey starts here.</p>
+
+                <form class="auth-form" method="POST" action="{{ url_for('signup') }}">
+                    <div class="input-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Sign Up</button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="{{ url_for('login') }}">Log In</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

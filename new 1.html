@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarist - Experience Egypt</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+
+    <!-- Local Stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles-1.css') }}">
+    <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar-landingpage">
+        <div class="logo-navbar">
+            <img src="{{ url_for('static', filename='images/tarist-logo.jpg') }}" alt="Tarist Logo" class="logo-image">
+        </div>
+        <div class="nav-links">
+            <!-- <a href="new 1.html" class="nav-item active">Home</a> Removed per user request -->
+            <a href="{{ url_for('how_it_works') }}" class="nav-item">How It Works</a>
+            <a href="{{ url_for('explore') }}" class="nav-item">Local Experiences</a>
+            <a href="{{ url_for('about') }}" class="nav-item">About Tarist</a>
+        </div>
+        <div class="auth-buttons">
+            <a href="{{ url_for('login') }}" class="login-btn">Log In</a>
+            <a href="{{ url_for('signup') }}" class="signup-btn">Sign Up</a>
+        </div>
+    </nav>
+
+    <!-- Hero Container -->
+    <div class="hero-container">
+
+        <!-- Floating Decorations -->
+        <div class="floating-dome floating-dome-1">
+            <div class="dome-small">
+                <div class="dome-spire"></div>
+                <div class="dome-crescent-top">☽</div>
+            </div>
+        </div>
+        <div class="floating-dome floating-dome-2">
+            <div class="dome-small">
+                <div class="dome-spire"></div>
+                <div class="dome-crescent-top">☽</div>
+            </div>
+        </div>
+
+        <!-- Experience Egypt Text -->
+        <div class="experience-egypt">
+            <h1 class="experience-text">EXPERIENCE EGYPT</h1>
+        </div>
+
+        <!-- CTA Button -->
+        <button class="cta-button" onclick="window.location.href='{{ url_for('explore') }}'">
+            <span class="cta-text">Start Your Egypt Journey</span>
+        </button>
+
+        <!-- Background Elements Removed -->
+
+        <!-- Taribot AI -->
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_button.css') }}">
+        <script src="{{ url_for('static', filename='js/ai_chat.js') }}" defer></script>
+    </div>
+</body>
+
+</html>
